@@ -1,0 +1,7 @@
+# Keep the 1.8 GB PDF library on Google Drive, NOT in GitHub/Vercel
+library/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.log
